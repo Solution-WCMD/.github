@@ -10,6 +10,8 @@
 <p align="center">
   <a href="https://www.solutionwcmd.com/"><strong>Website</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://store.steampowered.com/app/4055070/SolutionWCMD/?utm_source=github&amp;utm_medium=social&amp;utm_campaign=wishlist&amp;utm_content=organization-profile"><strong>Wishlist SolutionWCMD on Steam</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@SolutionWCMD"><strong>YouTube</strong></a>
   &nbsp;·&nbsp;
   <a href="#the-universe"><strong>The universe</strong></a>
@@ -28,9 +30,11 @@
 
 <a id="the-universe"></a>
 
-## SolutionWCMD is the universe. *Solution* is the game.
+## The game and its universe
 
-**SolutionWCMD** is an original narrative universe built across interactive stories, visual development, standalone experiences, reusable technology, and connected web services. Its central project, **Solution**, is a story-driven 2D horror adventure where charm, mystery, and occasional humor meet isolation, pursuit, and a corruption that can rewrite machines, bodies, memory, and reality.
+Our first game, **Solution – Where Charm Meets Dread**, is listed on Steam as **SolutionWCMD**. Play as Vey, a corrupted drone, and find a route through the bunker with Nait. Recovered documents, environmental puzzles, stealth and combat shape this original 2D horror adventure. [Explore the game](https://www.solutionwcmd.com/solution/) · [Find it on itch.io](https://solutionwcmd.itch.io/solutionwcmd)
+
+The wider **SolutionWCMD** universe spans interactive stories, visual development, standalone experiences and the technology we build for them.
 
 Deep beneath a ruined surface, **Vey** and **Nait** are trapped in a bunker built as a sanctuary and enforced as a prison. Their attempt to escape becomes a search for truth about the bunker, their past, and the presence that appears to be guiding them.
 
